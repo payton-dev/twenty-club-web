@@ -1,0 +1,49 @@
+{
+  "name": "Twenty Club — Crokinole Scorecard",
+  "short_name": "Twenty Club",
+  "description": "A premium crokinole scorecard: 1v1, 2v2, 3 and 4-player free-for-all, points play, match play, and long-term clubhouse stats.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1511",
+  "theme_color": "#0B1511",
+  "categories": ["sports", "utilities", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "New match",
+      "short_name": "New match",
+      "description": "Set up a new crokinole scorecard",
+      "url": "./#/new",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Clubhouse",
+      "short_name": "Clubhouse",
+      "description": "Career records and leaderboards",
+      "url": "./#/club",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
