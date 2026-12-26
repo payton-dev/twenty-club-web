@@ -1,6 +1,8 @@
 {
   "name": "Twenty Club — Crokinole Scorecard",
   "short_name": "Twenty Club",
+  "lang": "en",
+  "dir": "ltr",
   "description": "A premium crokinole scorecard: 1v1, 2v2, 3 and 4-player free-for-all, points play, match play, and long-term clubhouse stats.",
   "id": "./",
   "start_url": "./",
@@ -43,6 +45,27 @@
       "short_name": "Clubhouse",
       "description": "Career records and leaderboards",
       "url": "./#/club",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Stats Lab",
+      "short_name": "Stats Lab",
+      "description": "Advanced club analytics",
+      "url": "./#/stats",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Table Play",
+      "short_name": "Play",
+      "description": "Play crokinole on the physics table",
+      "url": "./#/play",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Live spectator",
+      "short_name": "Live",
+      "description": "Watch a live match or club night",
+      "url": "./#/live",
       "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
     }
   ]

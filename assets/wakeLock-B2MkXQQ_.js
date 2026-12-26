@@ -1,0 +1,1 @@
+function e(e=typeof navigator>`u`?void 0:navigator){return e?`wakeLock`in e&&typeof e.wakeLock?.request==`function`:!1}async function t(t=typeof navigator>`u`?void 0:navigator){if(!t||!e(t))return null;try{return await t.wakeLock.request(`screen`)}catch{return null}}async function n(e){if(e)try{e.released||await e.release()}catch{}}export{n,t};
